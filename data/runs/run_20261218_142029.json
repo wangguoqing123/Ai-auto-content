@@ -1,0 +1,120 @@
+{
+  "run_id": "run_20261218_142029",
+  "collection_date": "2026-12-18",
+  "started_at": "2026-12-18T06:20:29.693Z",
+  "finished_at": "2026-12-18T06:21:05.167Z",
+  "status": "partial_success",
+  "sources_total": 8,
+  "sources_succeeded": 7,
+  "sources_failed": 1,
+  "items_fetched": 2573,
+  "items_new": 6,
+  "items_duplicate": 2559,
+  "items_rejected": 8,
+  "duration_ms": 35474,
+  "failures": [
+    {
+      "source_id": "aihot-selected-24h",
+      "source_name": "AIHOT 24 小时精选",
+      "error": "HTTP 522 Connection Timeout with Origin Server"
+    }
+  ],
+  "source_runs": [
+    {
+      "source_id": "aihot-selected-24h",
+      "source_name": "AIHOT 24 小时精选",
+      "started_at": "2026-12-18T06:20:29.694Z",
+      "finished_at": "2026-12-18T06:21:05.041Z",
+      "status": "failed",
+      "items_fetched": 0,
+      "items_new": 0,
+      "items_duplicate": 0,
+      "items_rejected": 0,
+      "error": "HTTP 522 Connection Timeout with Origin Server"
+    },
+    {
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "started_at": "2026-12-18T06:20:29.743Z",
+      "finished_at": "2026-12-18T06:20:30.023Z",
+      "status": "success",
+      "items_fetched": 1474,
+      "items_new": 2,
+      "items_duplicate": 1472,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "google-ai-blog",
+      "source_name": "Google AI Blog",
+      "started_at": "2026-12-18T06:20:29.745Z",
+      "finished_at": "2026-12-18T06:20:30.044Z",
+      "status": "success",
+      "items_fetched": 20,
+      "items_new": 1,
+      "items_duplicate": 17,
+      "items_rejected": 2,
+      "error": null
+    },
+    {
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI and ML",
+      "started_at": "2026-12-18T06:20:30.024Z",
+      "finished_at": "2026-12-18T06:20:30.539Z",
+      "status": "success",
+      "items_fetched": 10,
+      "items_new": 0,
+      "items_duplicate": 9,
+      "items_rejected": 1,
+      "error": null
+    },
+    {
+      "source_id": "n8n-blog",
+      "source_name": "n8n Blog",
+      "started_at": "2026-12-18T06:20:30.044Z",
+      "finished_at": "2026-12-18T06:20:30.526Z",
+      "status": "success",
+      "items_fetched": 15,
+      "items_new": 2,
+      "items_duplicate": 13,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "hugging-face-blog",
+      "source_name": "Hugging Face Blog",
+      "started_at": "2026-12-18T06:20:30.526Z",
+      "finished_at": "2026-12-18T06:20:30.669Z",
+      "status": "success",
+      "items_fetched": 944,
+      "items_new": 0,
+      "items_duplicate": 939,
+      "items_rejected": 5,
+      "error": null
+    },
+    {
+      "source_id": "google-deepmind-blog",
+      "source_name": "Google DeepMind Blog",
+      "started_at": "2026-12-18T06:20:30.539Z",
+      "finished_at": "2026-12-18T06:20:30.615Z",
+      "status": "success",
+      "items_fetched": 100,
+      "items_new": 0,
+      "items_duplicate": 100,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "heygen-updates",
+      "source_name": "HeyGen Product Updates",
+      "started_at": "2026-12-18T06:20:30.615Z",
+      "finished_at": "2026-12-18T06:20:31.539Z",
+      "status": "success",
+      "items_fetched": 10,
+      "items_new": 1,
+      "items_duplicate": 9,
+      "items_rejected": 0,
+      "error": null
+    }
+  ]
+}
