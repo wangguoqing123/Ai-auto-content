@@ -1,0 +1,120 @@
+{
+  "run_id": "run_20270102_153611",
+  "collection_date": "2027-01-02",
+  "started_at": "2027-01-02T07:36:11.331Z",
+  "finished_at": "2027-01-02T07:36:15.275Z",
+  "status": "partial_success",
+  "sources_total": 8,
+  "sources_succeeded": 7,
+  "sources_failed": 1,
+  "items_fetched": 1747,
+  "items_new": 0,
+  "items_duplicate": 1747,
+  "items_rejected": 0,
+  "duration_ms": 3944,
+  "failures": [
+    {
+      "source_id": "aihot-selected-24h",
+      "source_name": "AIHOT 24 小时精选",
+      "error": "fetch failed"
+    }
+  ],
+  "source_runs": [
+    {
+      "source_id": "aihot-selected-24h",
+      "source_name": "AIHOT 24 小时精选",
+      "started_at": "2027-01-02T07:36:11.332Z",
+      "finished_at": "2027-01-02T07:36:15.204Z",
+      "status": "failed",
+      "items_fetched": 0,
+      "items_new": 0,
+      "items_duplicate": 0,
+      "items_rejected": 0,
+      "error": "fetch failed"
+    },
+    {
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "started_at": "2027-01-02T07:36:11.369Z",
+      "finished_at": "2027-01-02T07:36:11.540Z",
+      "status": "success",
+      "items_fetched": 1492,
+      "items_new": 0,
+      "items_duplicate": 1492,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "google-ai-blog",
+      "source_name": "Google AI Blog",
+      "started_at": "2027-01-02T07:36:11.370Z",
+      "finished_at": "2027-01-02T07:36:11.556Z",
+      "status": "success",
+      "items_fetched": 20,
+      "items_new": 0,
+      "items_duplicate": 20,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI and ML",
+      "started_at": "2027-01-02T07:36:11.540Z",
+      "finished_at": "2027-01-02T07:36:11.650Z",
+      "status": "success",
+      "items_fetched": 10,
+      "items_new": 0,
+      "items_duplicate": 10,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "n8n-blog",
+      "source_name": "n8n Blog",
+      "started_at": "2027-01-02T07:36:11.556Z",
+      "finished_at": "2027-01-02T07:36:11.626Z",
+      "status": "success",
+      "items_fetched": 15,
+      "items_new": 0,
+      "items_duplicate": 15,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "hugging-face-blog",
+      "source_name": "Hugging Face Blog",
+      "started_at": "2027-01-02T07:36:11.626Z",
+      "finished_at": "2027-01-02T07:36:11.720Z",
+      "status": "success",
+      "items_fetched": 100,
+      "items_new": 0,
+      "items_duplicate": 100,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "google-deepmind-blog",
+      "source_name": "Google DeepMind Blog",
+      "started_at": "2027-01-02T07:36:11.650Z",
+      "finished_at": "2027-01-02T07:36:11.749Z",
+      "status": "success",
+      "items_fetched": 100,
+      "items_new": 0,
+      "items_duplicate": 100,
+      "items_rejected": 0,
+      "error": null
+    },
+    {
+      "source_id": "heygen-updates",
+      "source_name": "HeyGen Product Updates",
+      "started_at": "2027-01-02T07:36:11.720Z",
+      "finished_at": "2027-01-02T07:36:12.372Z",
+      "status": "success",
+      "items_fetched": 10,
+      "items_new": 0,
+      "items_duplicate": 10,
+      "items_rejected": 0,
+      "error": null
+    }
+  ]
+}
